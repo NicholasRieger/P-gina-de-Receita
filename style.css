@@ -123,6 +123,7 @@ hr{
 
 .tabela-nutricional table{
     border-collapse: collapse;
+    margin-top: 10px;
 }
 
 .tabela-nutricional table td, th{
