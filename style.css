@@ -1,12 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html, body{
+html,
+body {
     min-height: 100vh;
     /* fallback universal */
     min-height: 100svh;
@@ -17,143 +18,154 @@ html, body{
     width: 100%;
 }
 
-body{
+body {
     background-color: #F3E5D8;
     line-height: 1.5;
 }
 
-main{
+main {
     background-color: #FFFFFF;
     color: hsl(30, 10%, 34%);
     font-family: "Outfit", "sans-serif";
 }
 
-main img{
+main img {
     width: 100%;
     box-shadow: 1px 1px 5px rgb(191, 190, 190);
 }
 
-.card{
+.card {
     padding: 45px;
 }
 
-.card h1{
+.card h1 {
     font-family: "Young Serif", serif;
     font-weight: 500;
     color: black;
 }
 
-.resumo{
+.resumo {
     margin: 10px 0;
 }
 
-.preparacao{
+.preparacao {
     background-color: #FFF7FC;
     border-radius: 5px;
     padding: 20px;
     margin: 25px 0px;
 }
 
-.preparacao h2{
+.preparacao h2 {
     color: hsl(332, 51%, 32%);
     font-family: "Outfit";
     font-weight: 550;
 }
 
-.preparacao ul{
+.preparacao ul {
     padding-left: 20px;
 }
 
-.preparacao ul li{
+.preparacao ul li {
     margin-top: 15px;
     padding-left: 10px;
 }
 
-.preparacao ul li span{
+.preparacao ul li span {
     font-weight: bold;
 }
 
-main h2{
+main h2 {
     font-family: "Young Serif", serif;
     font-weight: 400;
     color: hsl(14, 45%, 36%);
 }
 
-.ingredientes ul, .instrucoes ul{
+.ingredientes ul,
+.instrucoes ul {
     padding-left: 20px;
 }
 
-hr{
+hr {
     margin: 25px 0;
 }
 
-.ingredientes ul li{
+.ingredientes ul li {
     padding-left: 10px;
     margin-top: 15px;
 }
 
-.instrucoes ol{
+.instrucoes ol {
     color: hsl(14, 45%, 36%);
     margin: 10px 0px 0px 25px;
     font-weight: bold;
 }
 
-.instrucoes ol li{
+.instrucoes ol li {
     padding-left: 12px;
     margin-top: 15px;
 }
 
-.instrucoes li span{
+.instrucoes li span {
     color: hsl(30, 10%, 34%);
     font-weight: normal;
 }
 
-.tabela-nutricional{
+.tabela-nutricional {
     display: flex;
     flex-flow: column wrap;
 }
 
-.tabela-nutricional p{
+.tabela-nutricional p {
     margin: 15px 0;
 }
 
-.tabela-nutricional h2{
+.tabela-nutricional h2 {
     margin-bottom: 15px;
 }
 
-.tabela-nutricional table{
+.tabela-nutricional table {
     border-collapse: collapse;
     margin-top: 10px;
 }
 
-.tabela-nutricional table td, th{
+.tabela-nutricional table td,
+th {
     border-bottom: 0.1px solid rgba(185, 182, 182, 0.776);
     padding: 8px 0;
     font-weight: 400;
 }
 
-.nomeT{
+.nomeT {
     text-align: center;
 }
 
-.valorN{
+.valorN {
     color: hsl(14, 45%, 36%);
     font-weight: 600 !important;
 }
 
-@media screen and (min-width: 600px) {
-    body{
+@media screen and (min-width: 992px) {
+    body {
         display: grid;
         place-content: center;
     }
 
-    main{
+    main {
         width: 60%;
-        margin: 20% auto;
+        margin: 8% auto;
         border-radius: 10px;
     }
 
-    main img{
-        width: 80%;
+    main img {
+        width: 90%;
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 20px auto;
+        border-radius: 7px;
+    }
+
+    .card {
+        padding: 30px;
     }
 }
